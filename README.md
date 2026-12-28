@@ -19,7 +19,7 @@ git clone https://github.com/Yuuu0109/agent-skills.git
 将 `skills/intentional-frontend-design` 整个目录复制到 Codex 的 `skills` 目录（默认 `~/.codex/skills`；如配置 `CODEX_HOME`，则是 `$CODEX_HOME/skills`）。重启或刷新 Skill 列表后，可在对话中调用：
 
 ```text
-$intentional-frontend-design 为我的简历管理系统重新设计首页，先给方案，确认后再实现。
+$intentional-frontend-design 为指定产品设计前端页面，先给方案，确认后再实现。
 ```
 
 也可以直接让 Agent 阅读仓库中的 `SKILL.md` 并按其中步骤工作。该 Skill 不需要额外运行脚本或安装前端依赖；具体实现沿用目标项目的技术栈。
