@@ -1,0 +1,4 @@
+interface:
+  display_name: "Intentional Frontend Design"
+  short_description: "Design product-specific interfaces with intent"
+  default_prompt: "Use $intentional-frontend-design to clarify the product, propose a design, and implement after approval."
